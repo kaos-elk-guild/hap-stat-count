@@ -1,0 +1,1 @@
+Globs HAProxy stats dump files in a directory, tallies backend UP and DOWN summary counts, and returns strict non-zero exit codes on failures.
